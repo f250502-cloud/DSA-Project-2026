@@ -1,0 +1,12 @@
+01 Register Aircraft
+02 Add Normal Arrival
+03 Add Emergency Arrival
+04 Process Next Landing
+05 BFS Radar Sweep
+06 DFS Sector Traversal
+07 Find Fastest Route
+08 Generate Minimum Radar Coverage
+09 Display Flight Manifest
+10 Undo Last Command
+11 End Turn / Advance Tick
+12 Exit to Main Menu

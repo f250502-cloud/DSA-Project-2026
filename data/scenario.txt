@@ -1,0 +1,3 @@
+# tick callsign event sector priority fuel
+3 BB900 NORMAL Air_North 9 10
+6 BB901 FUEL Cache_East 5 5

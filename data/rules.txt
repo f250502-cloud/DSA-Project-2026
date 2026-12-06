@@ -1,0 +1,4 @@
+MAX_TICKS=30
+STARTING_CREDIBILITY=100
+WIN=Survive all 30 ticks
+LOSE=Crash, breach, war failure, or credibility reaches zero

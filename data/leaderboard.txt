@@ -1,0 +1,2 @@
+#|CRO|Result|Cred|Ticks|Crash|Hijack|Breach|Date
+#|M.BILAL|LOSE|97|2|0|0|0|2026-12-06

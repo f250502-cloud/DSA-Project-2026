@@ -1,0 +1,11 @@
+Control_Tower Runway_12 2
+Control_Tower Air_North 2
+Control_Tower Syntax_West 2
+Control_Tower Holding_Delta 1
+Air_North Runway_04 1
+Air_North Cache_East 1
+Cache_East Runway_09 1
+Syntax_West Runway_17 1
+Syntax_West Alpha_Tree 2
+Holding_Delta Alpha_Tree 3
+Alpha_Tree Restricted_Zone 2
